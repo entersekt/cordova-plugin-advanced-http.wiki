@@ -1,1 +1,1 @@
-Hi from Bughunter (Y)
+Hi from Bughunter
